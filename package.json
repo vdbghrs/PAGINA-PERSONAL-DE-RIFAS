@@ -1,0 +1,12 @@
+{
+  "name": "pagina-personal-de-rifas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema local y privado para administrar rifas personales.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f7f4"><meta name="description" content="Participa en sorteos simples y transparentes. Elige tus números favoritos y cruza los dedos."><meta property="og:title" content="Buena Suerte — Rifas"><meta property="og:description" content="Tu próximo gran momento puede empezar con un número."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><title>Buena Suerte — Rifas</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="topline"><span><i class="pulse"></i> SORTEOS TRANSPARENTES · BUENA SUERTE</span><button id="admin-link" class="link-button">Acceso administrador ↗</button></div>
+  <header class="site-header wrap"><a class="brand" href="/" aria-label="Suerte, inicio"><span class="brand-mark">✳</span> suerte<span class="brand-dot">.</span></a><nav aria-label="Navegación principal"><a href="#rifas">Rifas activas</a><a href="#como-funciona">Cómo funciona</a><button class="button button-dark button-small" id="header-cta">Ver números <span>↗</span></button></nav></header>
+  <main>
+    <section class="hero wrap"><div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span> UN POQUITO DE SUERTE CAMBIA TODO</div><h1>Tu próximo<br><em>gran momento.</em></h1><p class="hero-lede">Participa en sorteos simples, claros y transparentes. Elige tus números favoritos y cruza los dedos.</p><a class="button button-dark" href="#rifas">Explorar rifas <span>↘</span></a><div class="hero-note"><span class="avatars"><b>J</b><b>M</b><b>A</b></span><span>Tu próxima historia puede empezar aquí.</span></div></div>
+      <div class="hero-art" aria-label="Ilustración de un regalo y estrellas"><div class="sun-orbit"></div><div class="spark s1">✳</div><div class="spark s2">✦</div><div class="spark s3">✳</div><div class="ticket-illustration"><div class="ticket-top"><span>BUENA SUERTE</span><span>✦</span></div><div class="gift"><div class="gift-lid"><i></i></div><div class="gift-box"><i></i></div><div class="bow">∞</div></div><div class="ticket-bottom"><span>UN PREMIO TE ESPERA</span><span>✦ &nbsp; ✦ &nbsp; ✦</span></div></div><div class="floating-tag"><span>✦</span> Elige tu número</div></div></section>
+    <section class="trust-strip"><div class="wrap trust-inner"><span>✳&nbsp; FÁCIL DE PARTICIPAR</span><span>✦&nbsp; NÚMEROS A LA VISTA</span><span>↗&nbsp; ATENCIÓN PERSONAL</span><span>♡&nbsp; MUCHA SUERTE</span></div></section>
+    <section id="rifas" class="section wrap"><div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> ELIGE TU OPORTUNIDAD</div><h2>Rifas <em>en juego.</em></h2></div><p>Encuentra tu favorita, aparta tus números y prepárate para ganar.</p></div><div id="raffle-grid" class="raffle-grid"><div class="loading-card">Cargando las rifas…</div></div><div id="past-winners"></div></section>
+    <section id="como-funciona" class="how-section"><div class="wrap"><div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> TRES PASOS, ASÍ DE FÁCIL</div><h2>La suerte también<br><em>se organiza.</em></h2></div><p>Participar toma menos de un minuto. Lo demás es esperar ese momento.</p></div><div class="steps"><article><span class="step-no">01</span><div class="step-icon">▦</div><h3>Elige tu rifa</h3><p>Revisa el premio, la fecha del sorteo y el valor de cada número.</p></article><article><span class="step-no">02</span><div class="step-icon">✳</div><h3>Escoge números</h3><p>Selecciona tus favoritos y deja tus datos para reservarlos.</p></article><article><span class="step-no">03</span><div class="step-icon">♡</div><h3>Confirma y participa</h3><p>El administrador coordinará contigo el pago y confirmará tu participación.</p></article></div></div></section>
+    <section class="closing wrap"><div class="closing-star">✳</div><div><div class="eyebrow">A VECES TODO EMPIEZA CON UN NÚMERO</div><h2>¿Te animas a probar <em>tu suerte?</em></h2></div><a class="button button-light" href="#rifas">Ver rifas <span>↗</span></a></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/"><span class="brand-mark">✳</span> suerte<span class="brand-dot">.</span></a><span>Participa con responsabilidad · Buena Suerte © 2026</span><a href="#" id="footer-admin">Admin ↗</a></div></footer>
+
+  <div class="modal-backdrop hidden" id="modal"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" aria-label="Cerrar">×</button><div id="modal-content"></div></section></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/app.js" defer></script>
+</body></html>
